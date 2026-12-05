@@ -27,6 +27,7 @@ const paid = (description: string) => ({
 });
 
 const routes = {
+  "GET /": paid("API root"),
   "GET /coaches": paid("List of coaches"),
   "GET /coaches/*": paid("A coach, their playbooks, or their icon"),
   "GET /playbooks/*": paid("A playbook with compiled plays"),
@@ -50,6 +51,6 @@ const createPayment = async () => {
 
 let middleware: MiddlewareHandler | undefined;
 
-/** Charges 10 JPYC per request on every data endpoint. */
+/** Charges 10 JPYC per request on every endpoint, including /. */
 export const payment: MiddlewareHandler = async (c, next) =>
   (middleware ??= await createPayment())(c, next);

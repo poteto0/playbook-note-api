@@ -60,7 +60,7 @@ const app = new Hono<Env>()
 
 export type AppType = typeof app;
 
-/** Public entrypoint: every data endpoint requires an x402 payment. */
+/** Public entrypoint: every endpoint, including /, requires an x402 payment. */
 export default new Hono<Env>()
   .use((c, next) =>
     c.env.X402_DISABLED === "true" ? next() : payment(c, next),
