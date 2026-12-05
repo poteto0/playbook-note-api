@@ -1,0 +1,26 @@
+players = { p1, p2, p3, p4, p5 }
+
+state = {
+  baller = p1,
+  position = {
+    p1 = (0, 0),
+    p2 = (-30, 70),
+    p3 = (50, 60),
+    p4 = (-40, 60),
+    p5 = (60, -60),
+  },
+}
+
+actions = [
+  action = {
+    move = {
+      p5 ~[r]> (0, -80),
+    },
+    screen = {
+      p4 ~[r]> (-40, 60),
+    },
+    pass = {
+      p1 -> p5:after,
+    },
+  },
+]
