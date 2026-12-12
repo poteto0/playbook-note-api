@@ -4,6 +4,8 @@
 
 # playbook-note-api
 
+https://playbook-note.poteto-mahiro.com/
+
 日本語 | [English](./README_en.md)
 
 バスケットボールのコーチと、そのプレイブックを配信する Cloudflare Worker です。
@@ -40,13 +42,13 @@ pnpm deploy
 
 ## エンドポイント
 
-| パス                                 | 返すもの                                         |
-| ------------------------------------ | ------------------------------------------------ |
-| `/coaches`                           | コーチ一覧（プレイブック数つき）                 |
-| `/coaches/:id`                       | コーチと、コンパイル済みプレイブック・出典       |
-| `/coaches/:id/playbooks/:playbookId` | そのコーチの出典つきプレイブック 1 件            |
-| `/coaches/:id/icon`                  | コーチのアイコン                                 |
-| `/playbooks/:id`                     | 各プレイの `code` と `svg` を含むプレイブック    |
+| パス                                 | 返すもの                                      |
+| ------------------------------------ | --------------------------------------------- |
+| `/coaches`                           | コーチ一覧（プレイブック数つき）              |
+| `/coaches/:id`                       | コーチと、コンパイル済みプレイブック・出典    |
+| `/coaches/:id/playbooks/:playbookId` | そのコーチの出典つきプレイブック 1 件         |
+| `/coaches/:id/icon`                  | コーチのアイコン                              |
+| `/playbooks/:id`                     | 各プレイの `code` と `svg` を含むプレイブック |
 
 レスポンスの型と Hono RPC 用の `AppType` は `src/index.ts` から export しています。
 
