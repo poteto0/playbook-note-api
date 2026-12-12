@@ -1,0 +1,5 @@
+{
+  "name": "Stotts Blocker Mover",
+  "plays": ["stotts-blocker-mover.playbook"],
+  "tagIds": ["2"]
+}
