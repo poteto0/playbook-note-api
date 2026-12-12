@@ -4,6 +4,8 @@
 
 # playbook-note-api
 
+https://playbook-note.poteto-mahiro.com/
+
 [日本語](./README.md) | English
 
 A Cloudflare Worker that serves basketball coaches and their playbooks.
@@ -39,13 +41,13 @@ pnpm deploy
 
 ## Endpoints
 
-| Path                                 | Returns                                        |
-| ------------------------------------ | ---------------------------------------------- |
-| `/coaches`                           | coaches with their playbook count              |
-| `/coaches/:id`                       | a coach with compiled playbooks and sources    |
-| `/coaches/:id/playbooks/:playbookId` | one playbook with this coach's source          |
-| `/coaches/:id/icon`                  | the coach's icon                               |
-| `/playbooks/:id`                     | a playbook with each play's `code` and `svg`   |
+| Path                                 | Returns                                      |
+| ------------------------------------ | -------------------------------------------- |
+| `/coaches`                           | coaches with their playbook count            |
+| `/coaches/:id`                       | a coach with compiled playbooks and sources  |
+| `/coaches/:id/playbooks/:playbookId` | one playbook with this coach's source        |
+| `/coaches/:id/icon`                  | the coach's icon                             |
+| `/playbooks/:id`                     | a playbook with each play's `code` and `svg` |
 
 Response types and the Hono RPC `AppType` are exported from `src/index.ts`.
 
