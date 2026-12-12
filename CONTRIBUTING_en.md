@@ -8,7 +8,7 @@ playbooks: data files under `content/data`, no code changes needed.
 ## Adding a playbook
 
 Plays are written in [playbook-lang](https://github.com/poteto0/playbook-lang)
-(compiler v0.6.0). You can write and preview plays in the browser with the
+(compiler v0.7.0). You can write and preview plays in the browser with the
 [web playground](https://playbook-lang-app.poteto-mahiro.com/), then save each
 one as a `.playbook` file.
 
@@ -51,8 +51,8 @@ they run, with a source showing that coach running it:
   "born": "1974-04-08",
   "playbooks": [
     { "id": "1", "sourceUrl": "https://x.com/..." },
-    { "id": "2", "sourceUrl": "https://youtube.com/..." }
-  ]
+    { "id": "2", "sourceUrl": "https://youtube.com/..." },
+  ],
 }
 ```
 

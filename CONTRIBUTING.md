@@ -9,7 +9,7 @@
 ## プレイブックの追加方法
 
 プレイは [playbook-lang](https://github.com/poteto0/playbook-lang)
-（コンパイラ v0.6.0）で書きます。
+（コンパイラ v0.7.0）で書きます。
 [Web playground](https://playbook-lang-app.poteto-mahiro.com/)
 を使うとブラウザ上で書きながらプレビューできるので、できたものを 1 つずつ
 `.playbook` ファイルとして保存してください。
@@ -53,8 +53,8 @@ content/data/playbook/2/
   "born": "1974-04-08",
   "playbooks": [
     { "id": "1", "sourceUrl": "https://x.com/..." },
-    { "id": "2", "sourceUrl": "https://youtube.com/..." }
-  ]
+    { "id": "2", "sourceUrl": "https://youtube.com/..." },
+  ],
 }
 ```
 
